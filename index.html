@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ARIRANG ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #000000, #2b0000, #8b0000);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            font-family: Georgia, serif;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        h1 {
+            color: #800020; /* Burgundy */
+            font-weight: bold;
+            font-style: italic;
+            font-size: 2.8rem;
+            text-shadow: 0 0 15px rgba(139,0,0,0.7);
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 15px 35px;
+            font-size: 18px;
+            border: 2px solid #800020;
+            background: transparent;
+            color: #800020;
+            font-weight: bold;
+            font-style: italic;
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        button:hover {
+            background: #800020;
+            color: white;
+            transform: scale(1.1);
+        }
+
+        #message {
+            display: none;
+            margin-top: 30px;
+            font-size: 1.8rem;
+            color: #800020;
+            font-weight: bold;
+            font-style: italic;
+            animation: fadeIn 2s ease-in-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        .glow {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(139,0,0,0.4), transparent);
+            border-radius: 50%;
+            animation: pulse 4s infinite alternate;
+        }
+
+        @keyframes pulse {
+            from {transform: scale(1);}
+            to {transform: scale(1.3);}
+        }
+    </style>
+</head>
+<body>
+
+    <div class="glow"></div>
+
+    <h1>MY LOVE SONG IS ARIRANG AND ARI-ARIRANG 💜</h1>
+
+    <button onclick="showMessage()">OPEN ❤️</button>
+
+    <div id="message">
+        ARIRANG… ARIRANG… ARARIYO… ❤️<br><br>
+        SOME SONGS ARE NOT JUST MUSIC,<br>
+        THEY ARE FEELINGS. 💜
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
